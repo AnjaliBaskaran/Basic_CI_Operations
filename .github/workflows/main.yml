@@ -10,5 +10,5 @@ jobs:
       - name: Checkout Repository
         uses: actions/chechout@v4
       - name: CI check
-        run: echo "Continuous Integration Successful"
+        run: echo"Continuous Integration Successful"
     
